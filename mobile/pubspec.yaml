@@ -1,0 +1,30 @@
+name: tabuksuhp_marketplace_mobile
+description: A Flutter mobile scaffold for the Tabuksuhp marketplace.
+publish_to: none
+version: 0.1.0+1
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.5
+  http: ^0.13.6
+  provider: ^6.0.6
+  flutter_localizations:
+    sdk: flutter
+  intl: ^0.18.1
+  shared_preferences: ^2.0.20
+  image_picker: ^1.0.0
+  path_provider: ^2.0.16
+  path: ^1.8.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - lib/data/products.json
